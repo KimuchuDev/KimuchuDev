@@ -1,0 +1,232 @@
+
+<!--
+  GITHUB PROFILE README
+  Profile: KimuchuJr
+  Theme: Midnight Navy / Emerald / Electric Teal
+-->
+
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:071A1A,50:0B3D35,100:087F8C&text=JOSEPH%20KIMUCHU&fontColor=E8FFF8&fontSize=48&fontAlignY=42&desc=Engineering%20Ideas%20Into%20Reality&descAlignY=62&descSize=16&animation=fadeIn" width="100%" />
+
+  <h3>Software · Infrastructure · Security · Engineering</h3>
+
+  <p>
+    <a href="https://github.com/KimuchuJr">
+      <img src="https://img.shields.io/badge/GitHub-KimuchuJr-111827?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
+    <img src="https://img.shields.io/badge/Location-Kenya-087F8C?style=for-the-badge&logo=googlemaps&logoColor=white" />
+    <img src="https://komarev.com/ghpvc/?username=KimuchuJr&style=for-the-badge&color=0B6E69&label=PROFILE+VIEWS" />
+  </p>
+
+  <p>
+    <a href="https://linkedin.com">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+    </a>
+    <a href="https://github.com/KimuchuJr?tab=repositories">
+      <img src="https://img.shields.io/badge/Explore-My%20Repositories-0B6E69?style=flat-square&logo=github&logoColor=white" />
+    </a>
+  </p>
+
+</div>
+
+---
+
+## `whoami`
+
+```bash
+joseph@kimuchu:~$ whoami
+Software Engineer | Infrastructure Enthusiast | Builder
+
+joseph@kimuchu:~$ mission
+Build reliable, intelligent and secure technology.
+
+joseph@kimuchu:~$ currently
+Learning. Building. Experimenting. Shipping.
+```
+
+I'm Joseph Kimuchu, an engineer and technology enthusiast interested in building at the intersection of software, infrastructure, security and the built environment.
+
+My background combines civil engineering, architectural design, software engineering and technical problem-solving. I'm expanding that foundation into cloud infrastructure, DevOps, cybersecurity, AI automation and post-quantum cryptography.
+
+I believe in learning by building: understanding the fundamentals, experimenting with real systems and documenting the journey.
+
+**My philosophy:** Don't just learn the technology. Build something with it.
+
+---
+
+## `current_focus`
+
+<div align="center">
+
+| Area | Current direction |
+|:---|:---|
+| ☁️ Cloud & DevOps | Linux, Docker, CI/CD, AWS, GCP and infrastructure automation |
+| 💻 Software Engineering | Python, JavaScript, React, APIs and backend systems |
+| 🔐 Cybersecurity | Secure systems, cryptographic engineering and security fundamentals |
+| ⚛️ Post-Quantum Cryptography | ML-KEM, ML-DSA, SLH-DSA and quantum-resistant systems |
+| 🤖 AI & Automation | AI-powered workflows, integrations and intelligent applications |
+| 🏗️ Civil & Architectural Engineering | BIM, CAD, structural design and 3D visualization |
+
+</div>
+
+---
+
+## `technology_stack`
+
+### Programming & Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,c,html,css,react,nodejs" />
+</p>
+
+### DevOps, Cloud & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,docker,kubernetes,git,github,githubactions,aws,gcp,terraform,nginx" />
+</p>
+
+### Security, Data & Automation
+
+<p>
+  <img src="https://skillicons.dev/icons?i=openssl,mysql,postgres,redis,postman,vscode" />
+</p>
+
+### Design, BIM & Visualization
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,blender,ps,autocad" />
+</p>
+
+<p>
+  <sub>Tools and technologies represent my working toolkit and learning interests, not a claim of equal proficiency in every item.</sub>
+</p>
+
+---
+
+## `projects_and_ventures`
+
+I'm building a portfolio of practical engineering projects and independent ventures.
+
+### 01 — Kwantara
+
+**Quantum resilience, engineered.**
+
+An emerging post-quantum cryptography research and engineering initiative under Pazet.io.
+
+Areas of exploration:
+
+- NIST post-quantum cryptography standards.
+- ML-KEM, ML-DSA and SLH-DSA.
+- Hybrid cryptographic architectures.
+- Cryptographic benchmarking and experimentation.
+- Post-quantum migration research.
+
+**Stack:** C · Python · OpenSSL · liboqs · Linux · CMake · Docker
+
+[Explore my repositories](https://github.com/KimuchuJr?tab=repositories)
+
+### 02 — Pazet.io
+
+**Building technology that solves real problems.**
+
+A technology venture focused on software engineering, cloud solutions, DevOps and AI-powered automation.
+
+Areas of interest:
+
+- Cloud infrastructure and automation.
+- Web and software development.
+- AI integrations and workflow automation.
+- Secure and scalable applications.
+
+[Visit Pazet.io](https://pazet.io)
+
+### 03 — AEKNK Studio
+
+**Design. Engineering. Visualization.**
+
+An architectural and engineering design studio combining technical design, BIM and visualization.
+
+Areas of work:
+
+- Architectural drafting and documentation.
+- 3D modeling and visualization.
+- BIM workflows.
+- Structural and light-gauge steel design.
+
+[Visit AEKNK Studio](https://aeknk.co.ke)
+
+---
+
+## `learning_roadmap`
+
+Technology never stands still. Neither should an engineer.
+
+```text
+SOFTWARE ENGINEERING
+    ├── Python & JavaScript
+    ├── Backend APIs
+    ├── React & modern web development
+    └── Software architecture
+
+DEVOPS & CLOUD
+    ├── Linux administration
+    ├── Git & GitHub Actions
+    ├── Docker & Kubernetes
+    ├── Terraform & Infrastructure as Code
+    ├── AWS & Google Cloud
+    └── Monitoring & observability
+
+CYBERSECURITY & CRYPTOGRAPHY
+    ├── Networking fundamentals
+    ├── Application security
+    ├── Cryptographic engineering
+    ├── Post-quantum cryptography
+    └── Secure infrastructure
+
+AI & AUTOMATION
+    ├── LLM integrations
+    ├── Python automation
+    ├── API orchestration
+    └── Intelligent workflows
+```
+
+---
+
+## `github_statistics`
+
+<div align="center">
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KimuchuJr&show_icons=true&theme=transparent&hide_border=true&title_color=16C79A&icon_color=16C79A&text_color=9CA3AF&rank_icon=github" />
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KimuchuJr&layout=compact&theme=transparent&hide_border=true&title_color=16C79A&text_color=9CA3AF" />
+
+  <img width="90%" src="https://streak-stats.demolab.com?user=KimuchuJr&theme=transparent&hide_border=true&ring=16C79A&fire=16C79A&currStreakLabel=16C79A&sideLabels=9CA3AF&dates=9CA3AF" />
+
+</div>
+
+---
+
+## `connect`
+
+I'm interested in collaborating on meaningful engineering projects, open-source development, infrastructure, cryptography and automation.
+
+Whether it's solving a technical problem, building a product or exploring an emerging technology, I'm always open to learning and collaborating.
+
+<div align="center">
+
+  <a href="https://github.com/KimuchuJr">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20the%20Journey-111827?style=for-the-badge&logo=github" />
+  </a>
+
+  <br/><br/>
+
+  **BUILD · BREAK · LEARN · IMPROVE**
+
+  <br/>
+
+  <i>Engineering ideas into reality, one commit at a time.</i>
+
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:087F8C,50:16C79A,100:071A1A&section=footer" width="100%" />
+
+</div>
